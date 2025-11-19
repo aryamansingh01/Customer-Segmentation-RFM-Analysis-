@@ -1,0 +1,74 @@
+
+======================================================================
+FEATURE NORMALIZATION REPORT
+======================================================================
+
+NORMALIZATION METHOD: StandardScaler
+  - Formula: z = (x - mean) / std_dev
+  - Result: Mean = 0, Std Dev = 1
+  - Rationale: Best for hierarchical clustering
+
+DATASET INFORMATION
+Total customers: 315,807
+Features normalized: Recency, Frequency, Monetary
+
+ORIGINAL RFM STATISTICS
+Recency:
+  Mean: 305.71 days
+  Std Dev: 205.62 days
+  Min: 1.00 days
+  Max: 731.00 days
+
+Frequency:
+  Mean: 1.58 transactions
+  Std Dev: 0.81 transactions
+  Min: 1.00 transactions
+  Max: 8.00 transactions
+
+Monetary:
+  Mean: $403.33
+  Std Dev: $273.03
+  Min: $10.01
+  Max: $2583.13
+
+NORMALIZED RFM STATISTICS
+Recency_Normalized:
+  Mean: 0.0000000000 ≈ 0
+  Std Dev: 1.0000015832 ≈ 1
+  Min: -1.4819
+  Max: 2.0683
+
+Frequency_Normalized:
+  Mean: 0.0000000000 ≈ 0
+  Std Dev: 1.0000015832 ≈ 1
+  Min: -0.7171
+  Max: 7.8893
+
+Monetary_Normalized:
+  Mean: 0.0000000000 ≈ 0
+  Std Dev: 1.0000015832 ≈ 1
+  Min: -1.4406
+  Max: 7.9838
+
+VERIFICATION
+✓ Means are approximately 0 (within machine precision)
+✓ Standard deviations are approximately 1
+✓ Data is ready for clustering
+
+WHY NORMALIZE?
+1. Equal Feature Weighting: Without normalization, Monetary (large values)
+   would dominate distance calculations over Recency (small values)
+2. Algorithm Performance: Most clustering algorithms are sensitive to feature
+   scaling and perform better with normalized features
+3. Interpretability: Normalized features have the same scale, making it easier
+   to compare feature importance
+4. Convergence: Clustering algorithms converge faster with normalized data
+
+NEXT STEPS
+1. Apply hierarchical clustering algorithm (Ward's linkage)
+2. Generate dendrogram to visualize hierarchical relationships
+3. Determine optimal number of clusters
+4. Extract and profile clusters
+5. Compare RFM-based segments with clustering results
+
+======================================================================

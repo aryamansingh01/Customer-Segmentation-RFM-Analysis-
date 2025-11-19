@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "model_type": "Hierarchical Clustering",
+    "linkage_method": "ward",
+    "distance_metric": "euclidean",
+    "n_clusters": 4,
+    "features": [
+      "Recency",
+      "Frequency",
+      "Monetary"
+    ],
+    "normalization": "z-score standardization",
+    "training_date": "2025-11-18 18:44:54",
+    "training_samples": 315807,
+    "model_version": "1.0"
+  },
+  "normalization_params": {
+    "Recency_mean": 305.71224197057063,
+    "Recency_std": 205.6177670416591,
+    "Frequency_mean": 1.5832454632101252,
+    "Frequency_std": 0.8133490821877346,
+    "Monetary_mean": 403.334912905667,
+    "Monetary_std": 273.0266145832115
+  },
+  "cluster_centroids": {
+    "1": {
+      "Recency": 162.08159217590534,
+      "Frequency": 3.3971548746708615,
+      "Monetary": 960.5494364463292
+    },
+    "2": {
+      "Recency": 529.6308204441196,
+      "Frequency": 1.0,
+      "Monetary": 237.06826503064994
+    },
+    "3": {
+      "Recency": 175.19610197019983,
+      "Frequency": 1.0,
+      "Monetary": 275.59055704634795
+    },
+    "4": {
+      "Recency": 239.99202452797238,
+      "Frequency": 2.106989695923001,
+      "Monetary": 509.4988076572294
+    }
+  },
+  "cluster_personas": {
+    "1": "Champions",
+    "2": "Need Activation",
+    "3": "Need Activation",
+    "4": "Can't Lose Them"
+  }
+}

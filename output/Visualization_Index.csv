@@ -1,0 +1,18 @@
+File_Name,Category,Description
+01_rfm_distributions.png,EDA,RFM metric distributions
+02_outliers_boxplot.png,EDA,Outlier detection boxplots
+03_correlation_heatmap.png,EDA,RFM correlation heatmap
+12_silhouette_plot.png,Validation,Silhouette coefficient plot
+13_clusters_2d_validation.png,Validation,"2D cluster validation (R vs F, R vs M, F vs M)"
+14_clusters_3d_validation.png,Validation,3D cluster visualization
+15_clusters_3d_alt_view.png,Validation,3D cluster alternative view
+16_cluster_separation_heatmap.png,Validation,Cluster separation heatmap
+17_cluster_profiles.png,Profiling,Cluster profile comparison
+18_cluster_heatmap.png,Profiling,Cluster characteristic heatmap
+19_business_dashboard.png,Business,Business insights dashboard
+20_dendrogram_cutoff.png,Final,Hierarchical dendrogram with cutoff
+21_scatter_2d.png,Final,2D scatter plots (all combinations)
+22_scatter_3d.png,Final,3D scatter plot (full RFM space)
+23_bar_charts_rfm.png,Final,RFM comparison bar charts
+24_pie_charts_distribution.png,Final,Cluster distribution pie charts
+25_heatmap_rfm_patterns.png,Final,RFM pattern heatmap

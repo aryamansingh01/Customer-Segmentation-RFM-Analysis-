@@ -1,0 +1,81 @@
+
+================================================================================
+CLUSTER PROFILING & PERSONA ANALYSIS REPORT
+================================================================================
+
+EXECUTIVE SUMMARY
+--------------------------------------------------------------------------------
+Analysis Date: 2025-11-18 17:43:57
+Total Customers Analyzed: 315,807
+Number of Clusters: 4
+Total Revenue: $127,375,988.84
+
+KEY FINDINGS
+--------------------------------------------------------------------------------
+
+1. Highest Revenue Contributor: POTENTIAL LOYALISTS (Cluster 4)
+   - Revenue: $52,512,004.11 (41.2% of total)
+
+2. Largest Customer Segment: POTENTIAL LOYALISTS (Cluster 4)
+   - Customers: 103,066 (32.6% of base)
+
+3. Most At-Risk Segment: CHAMPIONS (Cluster 2)
+   - Avg Recency: 529.6 days (Very Inactive)
+   - Customers: 98,532
+
+
+CLUSTER PROFILES
+--------------------------------------------------------------------------------
+
+CLUSTER 1: LOST CUSTOMERS
+  Customers: 29,243 (9.3%)
+  Revenue: $28,089,347.17 (22.1%)
+  
+  RFM Metrics:
+    Recency: 162.1 days (median: 135.0)
+    Frequency: 3.40 purchases (median: 3.0)
+    Monetary: $960.55 (median: $922.69)
+
+CLUSTER 2: CHAMPIONS
+  Customers: 98,532 (31.2%)
+  Revenue: $23,358,810.29 (18.3%)
+  
+  RFM Metrics:
+    Recency: 529.6 days (median: 534.0)
+    Frequency: 1.00 purchases (median: 1.0)
+    Monetary: $237.07 (median: $230.92)
+
+CLUSTER 3: LOYAL CUSTOMERS
+  Customers: 84,966 (26.9%)
+  Revenue: $23,415,827.27 (18.4%)
+  
+  RFM Metrics:
+    Recency: 175.2 days (median: 170.0)
+    Frequency: 1.00 purchases (median: 1.0)
+    Monetary: $275.59 (median: $289.43)
+
+CLUSTER 4: POTENTIAL LOYALISTS
+  Customers: 103,066 (32.6%)
+  Revenue: $52,512,004.11 (41.2%)
+  
+  RFM Metrics:
+    Recency: 240.0 days (median: 210.0)
+    Frequency: 2.11 purchases (median: 2.0)
+    Monetary: $509.50 (median: $512.91)
+
+
+RECOMMENDATIONS PRIORITY
+--------------------------------------------------------------------------------
+1. PROTECT: Lost Customers - Highest value, needs retention focus
+2. GROW: Champions - Growth potential through engagement
+3. RECOVER: Champions - At-risk, needs reactivation
+4. ACQUIRE: Focus on bringing new customers into top segments
+
+FILES GENERATED
+--------------------------------------------------------------------------------
+- Cluster_Summary_Profile.csv
+- Cluster_Comparison_Table.csv
+- 18_cluster_heatmap.png
+- Cluster_Profiling_Report.txt
+
+================================================================================

@@ -1,0 +1,5 @@
+Cluster,Persona,Customers,% of Base,Total Revenue,% Revenue,Avg Recency,Avg Frequency,Avg Monetary
+1,Lost Customers,"29,243",9.3%,"$28,089,347.17",22.1%,162.1 days,3.4 purchases,$960.55
+2,Champions,"98,532",31.2%,"$23,358,810.29",18.3%,529.6 days,1.0 purchases,$237.07
+3,Loyal Customers,"84,966",26.9%,"$23,415,827.27",18.4%,175.2 days,1.0 purchases,$275.59
+4,Potential Loyalists,"103,066",32.6%,"$52,512,004.11",41.2%,240.0 days,2.1 purchases,$509.50

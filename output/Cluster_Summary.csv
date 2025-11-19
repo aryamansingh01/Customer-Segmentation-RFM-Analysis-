@@ -1,0 +1,5 @@
+Cluster,Customer_ID_count,Recency_mean,Recency_median,Recency_min,Recency_max,Frequency_mean,Frequency_median,Frequency_min,Frequency_max,Monetary_mean,Monetary_median,Monetary_sum,Monetary_min,Monetary_max
+1,29243,162.08,135.0,1,712,3.4,3.0,3,8,960.55,922.69,28089347.17,217.55,2583.13
+2,98532,529.63,534.0,282,731,1.0,1.0,1,1,237.07,230.92,23358810.29,10.01,500.0
+3,84966,175.2,170.0,1,443,1.0,1.0,1,1,275.59,289.42,23415827.27,10.02,500.0
+4,103066,239.99,210.0,1,730,2.11,2.0,2,4,509.5,512.91,52512004.11,21.57,998.6

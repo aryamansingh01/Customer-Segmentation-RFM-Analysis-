@@ -1,0 +1,5 @@
+Cluster,Persona,Opportunity_Type,Opportunity_Size,Recommended_Products,Current_Avg_Spend,Lift_Potential_Pct,Incremental_per_Customer,Total_Incremental_Potential,Customers_in_Cluster
+1,Champions,Premium Upsell,VERY HIGH,"Premium/exclusive products, Extended warranties, Premium support",960.5494364463292,35.0,336.1923027562152,9831271.5095,29243
+2,Need Activation,Entry-Level Upsell,MEDIUM,"Starter bundles, Entry-level upgrades, Auto-replenish programs",237.06826503064994,10.0,23.706826503064995,2335881.029,98532
+3,Need Activation,Entry-Level Upsell,MEDIUM,"Starter bundles, Entry-level upgrades, Auto-replenish programs",275.59055704634795,10.0,27.559055704634797,2341582.7270000004,84966
+4,Can't Lose Them,Cross-sell & Bundles,HIGH,"Complementary products, Bundles, Subscription services",509.4988076572294,25.0,127.37470191430735,13128001.027500002,103066

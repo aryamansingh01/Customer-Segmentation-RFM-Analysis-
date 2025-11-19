@@ -1,0 +1,50 @@
+
+======================================================================
+DATA CLEANING & PREPARATION REPORT
+======================================================================
+
+CLEANING STEPS PERFORMED
+✓ Duplicate transactions removed
+✓ Missing values handled
+✓ Cancelled orders (negative amounts) removed
+✓ Test/admin accounts filtered
+✓ Date columns converted to datetime format
+✓ Analysis reference date set
+
+DATASET STATISTICS
+Initial row count: 500,000
+Final row count: 500,000
+Rows removed: 0
+
+Total transactions: 500,000
+Unique customers: 315,807
+Average transactions per customer: 1.58
+
+DATE RANGE
+Earliest transaction: 2023-11-18
+Latest transaction: 2025-11-17
+Analysis reference date: 2025-11-18
+Time span: 730 days
+
+PURCHASE AMOUNT DISTRIBUTION
+Total revenue: $127,375,988.84
+Mean: $254.75
+Median: $254.73
+Std Dev: $141.52
+Min: $10.00
+Max: $500.00
+
+PRODUCT CATEGORIES
+Product_Category
+Food           125158
+Electronics    125039
+Home           124972
+Clothing       124831
+
+DATA QUALITY METRICS
+Missing values: 0
+Duplicate rows: 0
+Negative/zero amounts: 0
+
+STATUS: ✓ DATA READY FOR RFM CALCULATION
+======================================================================

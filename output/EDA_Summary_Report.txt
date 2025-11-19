@@ -1,0 +1,50 @@
+
+======================================================================
+EXPLORATORY DATA ANALYSIS SUMMARY REPORT
+======================================================================
+
+DATASET OVERVIEW
+Total Transactions: 500,000
+Total Unique Customers: 315,807
+Date Range: 2023-11-18 to 2025-11-17
+Time Period: 730 days (2.00 years)
+
+TRANSACTION METRICS
+Average Daily Transactions: 683.99
+Average Monthly Transactions: 20000.00
+Average Transactions per Customer: 1.58
+
+PURCHASE AMOUNT METRICS
+Total Revenue: $127,375,988.84
+Mean Purchase: $254.75
+Median Purchase: $254.73
+Std Deviation: $141.52
+Range: $10.00 - $500.00
+
+CUSTOMER METRICS
+Avg Transactions per Customer: 1.58
+Avg Customer Lifetime Value: $403.33
+Median Customer Lifetime Value: $365.61
+
+PRODUCT CATEGORY BREAKDOWN
+Product_Category
+Food           125158
+Electronics    125039
+Home           124972
+Clothing       124831
+
+DATA QUALITY
+Missing Values: 0
+Duplicate Rows: 0
+Negative/Zero Amounts: 0
+Outliers Detected: 0 (0.00%)
+
+KEY FINDINGS
+1. The dataset spans 2 years with relatively consistent transaction volume
+2. Purchase amounts follow a relatively uniform distribution
+3. Customer engagement varies significantly (frequency and spending patterns)
+4. All four product categories are represented in the transaction data
+5. Data quality is excellent with no missing values or duplicates
+
+
+======================================================================

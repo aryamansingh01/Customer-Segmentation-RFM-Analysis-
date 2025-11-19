@@ -1,0 +1,4 @@
+Analysis Reference Date: 2025-11-18
+Most Recent Transaction: 2025-11-17
+Dataset Size: 500,000 transactions
+Unique Customers: 315,807

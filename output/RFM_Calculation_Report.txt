@@ -1,0 +1,53 @@
+
+======================================================================
+RFM METRICS CALCULATION REPORT
+======================================================================
+
+ANALYSIS PARAMETERS
+Reference Date: 2025-11-18
+Total Transactions Analyzed: 500,000
+Unique Customers: 315,807
+Data Range: 2023-11-18 to 2025-11-17
+
+RECENCY METRICS (Days since last purchase)
+  Mean: 305.71 days
+  Median: 278.00 days
+  Std Dev: 205.62 days
+  Min: 1 days
+  Max: 731 days
+  
+  Active in last 30 days: 20,141 customers (6.38%)
+  Active in last 90 days: 57,824 customers (18.31%)
+  Dormant (>180 days): 206,770 customers (65.47%)
+
+FREQUENCY METRICS (Transaction count)
+  Mean: 1.58 transactions
+  Median: 1.00 transactions
+  Std Dev: 0.81 transactions
+  Min: 1 transactions
+  Max: 8 transactions
+  
+  One-time buyers: 183,498 customers (58.10%)
+  Repeat customers (>1): 132,309 customers (41.90%)
+  Loyal customers (>5): 291 customers (0.09%)
+
+MONETARY METRICS (Total spending)
+  Total Revenue: $127,375,988.84
+  Mean: $403.33
+  Median: $365.61
+  Std Dev: $273.03
+  Min: $10.01
+  Max: $2583.13
+  
+  High-value customers (top 10%): $781.00+
+  Low-value customers (bottom 10%): $91.34 or less
+
+VALIDATION RESULTS
+✓ Missing values: 0
+✓ Duplicate customers: 0
+✓ All calculations verified with spot-checks
+✓ Logical consistency check passed
+✓ Customer count matches original data
+
+
+======================================================================
