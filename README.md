@@ -1,7 +1,7 @@
 # Customer-Segmentation-RFM-Analysis-
 
 
-## ðŸ“‹ Project Overview
+## Project Overview
 
 This project implements a comprehensive **customer segmentation strategy** using **RFM (Recency, Frequency, Monetary) analysis** combined with **hierarchical clustering** to identify and profile distinct customer groups. The goal is to enable data-driven marketing strategies, personalized customer engagement, and revenue optimization.
 
@@ -14,7 +14,7 @@ Segment customers into actionable clusters to:
 
 ---
 
-## ðŸ“Š Project Deliverables
+## Project Deliverables
 
 ### 1. Customer Segmentation
 - **4 Distinct Clusters Identified:**
@@ -35,7 +35,7 @@ Segment customers into actionable clusters to:
 
 ---
 
-## ðŸ”§ Technical Implementation
+## Technical Implementation
 
 ### Data Pipeline
 1. **Data Loading & Cleaning**: Customer transaction data with purchase dates and amounts
@@ -76,7 +76,7 @@ clusters = kmeans.fit_predict(rfm_scaled)
 
 ---
 
-## ðŸ“ˆ Analysis Outputs
+## Analysis Outputs
 
 ### Visualizations Generated
 1. **Customer Distribution by Cluster** (Pie chart)
@@ -100,7 +100,7 @@ clusters = kmeans.fit_predict(rfm_scaled)
 
 ---
 
-## ðŸ’¡ Business Recommendations
+## Business Recommendations
 
 ### By Cluster Strategy
 
@@ -128,39 +128,51 @@ clusters = kmeans.fit_predict(rfm_scaled)
 
 ---
 
-## ðŸ“ Project Structure
+## Project Structure
 
 ```
 customer-segmentation-rfm/
-â”œâ”€â”€ README.md
-â”œâ”€â”€ data/
-â”‚   â”œâ”€â”€ customer_transactions.csv
-â”‚   â””â”€â”€ raw_data/
-â”œâ”€â”€ notebooks/
-â”‚   â”œâ”€â”€ 01_data_loading_cleaning.ipynb
-â”‚   â”œâ”€â”€ 02_eda_exploratory_analysis.ipynb
-â”‚   â”œâ”€â”€ 03_rfm_calculation.ipynb
-â”‚   â”œâ”€â”€ 04_normalization_preprocessing.ipynb
-â”‚   â”œâ”€â”€ 05_hierarchical_clustering.ipynb
-â”‚   â”œâ”€â”€ 06_kmeans_optimization.ipynb
-â”‚   â”œâ”€â”€ 07_cluster_profiling.ipynb
-â”‚   â””â”€â”€ 08_business_insights.ipynb
-â”œâ”€â”€ src/
-â”‚   â”œâ”€â”€ rfm_engine.py
-â”‚   â”œâ”€â”€ clustering_models.py
-â”‚   â”œâ”€â”€ visualization_utils.py
-â”‚   â””â”€â”€ business_metrics.py
-â”œâ”€â”€ outputs/
-â”‚   â”œâ”€â”€ visualizations/
-â”‚   â”œâ”€â”€ cluster_profiles.csv
-â”‚   â”œâ”€â”€ business_recommendations.md
-â”‚   â””â”€â”€ marketing_budget_allocation.csv
-â””â”€â”€ requirements.txt
+├── README.md
+├── LICENSE
+├── requirements.txt
+├── data/
+│   ├── customer_transactions.csv
+│   └── raw_data/
+├── notebooks/
+│   ├── 01_data_loading_cleaning.ipynb
+│   ├── 02_eda_exploratory_analysis.ipynb
+│   ├── 03_rfm_calculation.ipynb
+│   ├── 04_normalization_preprocessing.ipynb
+│   ├── 05_hierarchical_clustering.ipynb
+│   ├── 06_kmeans_optimization.ipynb
+│   ├── 07_cluster_profiling.ipynb
+│   └── 08_business_insights.ipynb
+├── src/
+│   ├── rfm_engine.py
+│   ├── clustering_models.py
+│   ├── visualization_utils.py
+│   └── business_metrics.py
+├── outputs/
+│   ├── visualizations/
+│   │   ├── 24_pie_charts_distribution.jpeg
+│   │   ├── 25_heatmap_rfm_patterns.jpeg
+│   │   ├── 08_dendrogram_sample.jpeg
+│   │   ├── 19_business_dashboard.jpeg
+│   │   ├── 17_cluster_profiles.jpeg
+│   │   ├── 03_customer_patterns.jpeg
+│   │   ├── 10_clusters_3d.jpeg
+│   │   ├── 09_silhouette_analysis.jpeg
+│   │   ├── 11_clusters_2d.jpeg
+│   │   └── 07_normalization_comparison.jpeg
+│   ├── cluster_profiles.csv
+│   ├── business_recommendations.md
+│   └── marketing_budget_allocation.csv
+
 ```
 
 ---
 
-## ðŸš€ Getting Started
+## Getting Started
 
 ### Prerequisites
 - Python 3.8+
@@ -184,14 +196,14 @@ jupyter notebook
 ### Running the Analysis
 
 ```bash
-# Execute notebooks in order (01 â†’ 08)
+# Execute notebooks in order
 # Or run the complete pipeline:
 python src/clustering_models.py --input data/customer_transactions.csv --output outputs/
 ```
 
 ---
 
-## ðŸ“Š Key Findings & Insights
+## Key Findings & Insights
 
 ### Clustering Quality
 - **Silhouette Score**: 0.3552 (indicating well-separated clusters)
@@ -211,7 +223,7 @@ python src/clustering_models.py --input data/customer_transactions.csv --output 
 
 ---
 
-## ðŸ” Validation & Testing
+## Validation & Testing
 
 ### Clustering Validation Methods
 âœ… Silhouette Analysis - Optimal 4 clusters confirmed  
@@ -261,19 +273,19 @@ Contributions are welcome! Please:
 
 ---
 
-## ðŸ“„ License
+## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
 ---
 
-## ðŸ“§ Contact & Questions
+## Contact & Questions
 
-For questions or feedback, please open an issue on GitHub or contact the project maintainer.
+For questions or feedback, please open an issue on GitHub or contact the aryamansingh585@gmail.com
 
 ---
 
-## ðŸ™ Acknowledgments
+## Acknowledgments
 
 - Dataset sourced from customer transaction history
 - Analysis inspired by industry best practices in customer segmentation
@@ -281,7 +293,7 @@ For questions or feedback, please open an issue on GitHub or contact the project
 
 ---
 
-## ðŸ“š References & Resources
+## References & Resources
 
 - RFM Analysis Theory: Customer Analytics Handbook
 - Hierarchical Clustering: SciPy Documentation
@@ -290,6 +302,3 @@ For questions or feedback, please open an issue on GitHub or contact the project
 
 ---
 
-**Last Updated**: November 18, 2025  
-**Version**: 1.0  
-**Status**: Production Ready âœ…
