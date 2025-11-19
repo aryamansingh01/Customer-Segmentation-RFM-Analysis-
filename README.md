@@ -226,10 +226,10 @@ python src/clustering_models.py --input data/customer_transactions.csv --output 
 ## Validation & Testing
 
 ### Clustering Validation Methods
-âœ… Silhouette Analysis - Optimal 4 clusters confirmed  
-âœ… Dendrogram Inspection - Clear cluster hierarchies  
-âœ… 3D Visualization - Cluster separation verified  
-âœ… Business Logic Check - Results align with RFM theory  
+Silhouette Analysis - Optimal 4 clusters confirmed  
+Dendrogram Inspection - Clear cluster hierarchies  
+3D Visualization - Cluster separation verified  
+Business Logic Check - Results align with RFM theory  
 
 ### Cross-Validation
 - Hold-out test set: 20% of customer data
@@ -237,7 +237,7 @@ python src/clustering_models.py --input data/customer_transactions.csv --output 
 
 ---
 
-## ðŸ“ˆ Use Cases & Applications
+## Use Cases & Applications
 
 1. **Marketing Segmentation**: Targeted email campaigns by cluster
 2. **Product Recommendations**: Personalized offers based on buying patterns
@@ -249,7 +249,7 @@ python src/clustering_models.py --input data/customer_transactions.csv --output 
 
 ---
 
-## ðŸ“ Future Enhancements
+## Future Enhancements
 
 - [ ] Implement predictive CLV models (e.g., Pareto/NBD)
 - [ ] Add customer demographics and behavioral features
@@ -262,7 +262,7 @@ python src/clustering_models.py --input data/customer_transactions.csv --output 
 
 ---
 
-## ðŸ¤ Contributing
+## Contributing
 
 Contributions are welcome! Please:
 1. Fork the repository
